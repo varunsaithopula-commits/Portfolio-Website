@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Varun Sai | SAP ABAP Cloud Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Varun Sai — Computer Science and Engineering undergraduate and SAP Certified Back-End Developer (ABAP Cloud), building scalable enterprise applications with SAP RAP, CDS Views, EML, ABAP SQL, and Clean Core principles."
+    />
+    <meta name="theme-color" content="#FFFFFF" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Varun Sai | SAP ABAP Cloud Developer" />
+    <meta
+      property="og:description"
+      content="SAP Certified Back-End Developer – ABAP Cloud specializing in SAP RAP, CDS Views, EML, OData Services, and Clean Core enterprise applications."
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Varun Sai | SAP ABAP Cloud Developer" />
+    <meta
+      name="twitter:description"
+      content="SAP Certified Back-End Developer – ABAP Cloud specializing in SAP RAP, CDS Views, EML, and Clean Core enterprise applications."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Typography: Plus Jakarta Sans (Headings), Inter (Body), JetBrains Mono (Technical Labels) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Default to polished light theme unless user previously saved dark preference -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vs-portfolio-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-ground dark:bg-dark-ground text-ink dark:text-dark-ink font-body antialiased selection:bg-pro-blue/15 selection:text-pro-blue dark:selection:bg-dark-pro-blue/25 dark:selection:text-dark-pro-blue transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
